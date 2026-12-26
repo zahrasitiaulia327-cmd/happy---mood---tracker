@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Mood Tracker</title>
+    <link rel="stylesheet" href="HappyMoodTraker.css">
+</head>
+<body>
+    
+<div class="container">
+
+    <aside class="sidebar">
+        <h2> 🌸 Happy Mood</h2>
+        <p class="subtitle">Little Space for you</p>
+        
+        <nav>
+            <a href="#home" class="active">🏠 Dashboard</a>
+            <a href="#mood">💗 My Mood</a>
+            <a href="#journal">📖 My Journal</a>
+            <a href="#calendar">📅 Calendar</a>
+            <a href="#statistics">📊 Statistics </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>♡ Take care of yourself ♡</p>
+        </div>
+    </aside>
+
+    <main class="content">
+
+        <section id="home">
+            <div class="topbar">
+                <div>
+                    <h1>Hello, Sunshine!!! 🌷</h1>
+                    <p>Welcome to your little happy space.</p>
+                </div>
+                <div class="date" id="todayDate"></div>
+            </div>
+
+            <div class="welcome-card">
+                <div>
+                    <h2>Every day is a new beginning! 💕</h2>
+                    <p>Don't forget to apprecite yourself today.</p>
+                    <a href="#mood" class="start-btn">Check My Moodn ♡</a>
+                </div>
+                <div class="flower">🌸</div>
+            </div>
+
+            <div class="motivation">
+                <h3>✨ Daily Motivation</h3>
+                <p id="quote">You are doing better than you think!</p>
+                <button onclick="newQuote()">New Message ♡</button>
+            </div>
+        </section>
+
+        <section id="mood">
+            <div class="section-title">
+                <h2>How are you feeling today? 💗</h2>
+                <p>Choose the emoji that describes your mood.</p>
+            </div>
+
+            <div class="mood-options">
+                <button class="mood-btn" data-mood="Happy" data-emoji="🥰">
+                    🥰<span>Happy</span>
+                </button>
+                <button class="mood-btn" data-mood="Good" data-emoji="😊">
+                    😊<span>Good</span>
+                </button>
+                <button class="mood-btn" data-mood="Normal" data-emoji="😐">
+                    😐<span>Normal</span>
+                </button>
+                <button class="mood-btn" data-mood="Sad" data-emoji="😢">
+                    😢<span>Sad</span>
+                </button>
+                <button class="mood-btn" data-mood="Tired" data-emoji="😫">
+                    😫<span>Tired</span>
+                </button>
+            </div>
+
+            <div class="journal-card">
+                <h3>What happened today? ✍️</h3>
+                <textarea id="moodNote" palceholder="Write your feelings here..."></textarea>
+                <button class="save-btn" onclick="saveMood()">Save My Mood  💗</button>
+                <p id="saveMassage"></p>
+            </div>
+        </section>
+
+        <section id="journal">
+            <div class="section-title">
+                <h2>My Little Journal  📖</h2>
+                <p>Your feelings are always worth writing down.</p>
+            </div>
+            <div id="journalList" class="journal-list"></div>
+        </section>
+
+        <section id="calendar">
+            <div class="section-title">
+                <h2>My Mood Calendar 📅</h2>
+                <p>See your mood journey every month.</p>
+            </div>
+            <div class="calendar-card">
+                <div class="calendar-header">
+                    <button onclick="changeMonth(-1)"></button>
+                    <h3 id="monthYear"></h3>
+                    <button onclick="changeMonth(1)"></button>
+                </div>
+                <div class="calendar-grid" id="calendarGrid"></div>
+            </div>
+        </section>
+
+        <section id="statistics">
+            <div class="section-title">
+                <h2>Mood Statistics 📊</h2>
+                <p>A little look ata your feelings.</p>
+            </div>
+
+            <div class="stats-card">
+                <h3>Your Mood Summary</h3>
+                <div id="moodStats"></div>
+                <p id="totalEntries"></p>
+            </div>
+        </section>
+
+        <footer>
+            Made with 💗 for your little happy days.
+        </footer>
+    </main>
+</div>
+
+<script src="HappyMoodTraker.js"></script>
+</body>
+</html>
